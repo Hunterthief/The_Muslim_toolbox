@@ -100,6 +100,7 @@ For broader access on computers or browsers.
 * <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube Channels</a> - Channels like Bayyinah Institute for tafsir and lectures. Supports English.
 * <a href="https://seekersguidance.org/" target="_blank" rel="noopener noreferrer">SeekersGuidance</a> - Free Islamic courses and answers. Supports English.
 * <a href="https://www.islamicfinder.org/" target="_blank" rel="noopener noreferrer">IslamicFinder</a> - Web version for prayer times. Supports multiple languages.
+* <a href="https://todaytally.com/prayer-times" target="_blank" rel="noopener noreferrer">TodayTally Prayer Times</a> - Free prayer times by city with Sehri and Iftar times, the Hijri date and optional prayer notifications. Installable as a PWA. Supports English, Arabic, Bangla, Urdu, Hindi, Indonesian, Turkish, French, Spanish and Portuguese.
 * <a href="https://www.halaltrip.com/" target="_blank" rel="noopener noreferrer">HalalTrip</a> - Web halal travel planner. Supports English.
 * <a href="https://www.ck12.org/" target="_blank" rel="noopener noreferrer">CK-12 Foundation</a> - Free educational resources with Islamic integration potential. Supports English.
 * <a href="https://www.arabbarometer.org/" target="_blank" rel="noopener noreferrer">Arab Barometer</a> - Data on Muslim societies. Supports English.
