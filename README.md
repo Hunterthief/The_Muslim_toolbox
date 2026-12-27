@@ -76,6 +76,7 @@ Essential apps for prayer, Quran, and daily reminders. Many are free with option
 * <a href="https://halals.app/" target="_blank" rel="noopener noreferrer">halals app</a> - Community-based halal food discovery. Supports English.
 * <a href="https://verifyhalal.com/" target="_blank" rel="noopener noreferrer">Verify Halal</a> - JAKIM-endorsed halal verifier. Supports English.
 * <a href="https://halalscan.app/" target="_blank" rel="noopener noreferrer">HalalScan</a> - Free product and restaurant scanner. Supports English.
+* <a href="https://is-halal.com/" target="_blank" rel="noopener noreferrer">IsHalal</a> - Free halal checker for food, drink and cosmetics: scan or search a product and see the ingredient or certifier behind the answer, for your school of thought; UK restaurants too. No ads. Supports English, Urdu, Arabic.
 * <a href="https://play.google.com/store/apps/details?id=com.tarteeb.myapp" target="_blank" rel="noopener noreferrer">Tarteeb</a> - Islamic productivity with habit tracking. Supports English.
 * <a href="https://apps.apple.com/gd/app/eebadat-islamic-habit-tracker/id6569246393" target="_blank" rel="noopener noreferrer">Eebadat</a> - Habit tracker with Islamic routines. Supports English.
 * <a href="https://thimar-mr.netlify.app/welcome" target="_blank" rel="noopener noreferrer">Thimar</a> - Prayer-centric scheduling. Supports English.
