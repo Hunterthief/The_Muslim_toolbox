@@ -86,6 +86,8 @@ Essential apps for prayer, Quran, and daily reminders. Many are free with option
 * <a href="https://gtaf.org/apps/sadiq/" target="_blank" rel="noopener noreferrer">Sadiq Islamic App</a> - Duas, prayer reminders, Hijri calendar. Supports English.
 * <a href="https://zoya.finance/" target="_blank" rel="noopener noreferrer">Zoya</a> - Halal investing app for screening and tracking Shariah-compliant stocks, ETFs, and funds using AAOIFI standards. Features portfolio sync, alerts, and Zakat calculator. Supports English.
 * <a href="https://www.purepofo.com/" target="_blank" rel="noopener noreferrer">PurePofo</a> - Tool for finding halal stocks and building high-performing portfolios. Supports English.
+* <a href="https://tankiya.com/" target="_blank" rel="noopener noreferrer">Tankiya</a> - Halal stock screener that shows the AAOIFI Standard 21 debt, cash, and impure revenue ratios from each company filing, with Halal, Haram, Needs Triage, and Not Screened labels. Zakat and purification calculators. Free plan. Web, iOS, and Android. Supports English.
+* <a href="https://www.joinmajlis.app/" target="_blank" rel="noopener noreferrer">Majlis</a> - Daily voice app for Muslims: one question at Fajr, voice answers up to 60 seconds, blind voting, and a winner at midnight. Spaces for MSAs, halaqas, and masjid circles. Free core, no ads. iOS and Android. Supports 14 languages.
 * <a href="https://www.islamicfinance.app/islamic-mortgage-calculator" target="_blank" rel="noopener noreferrer">Islamic Mortgage Calculator</a> - free, easy-to-use calculator for comparing Islamic home financing options. Helps estimate payments based on Shariah-compliant models such as Murabaha and Ijara, making it useful for Muslims seeking halal alternatives to conventional mortgages. Web-based, no signup required.
 
 ### Desktop & Web Tools
@@ -121,6 +123,7 @@ For developers building Islamic tools.
 * <a href="https://quran.api-docs.io/" target="_blank" rel="noopener noreferrer">Quran.com API</a> - Quran data access. Supports English.
 * <a href="https://sunnah.com/api" target="_blank" rel="noopener noreferrer">Sunnah API</a> - Hadith API. Supports English.
 * <a href="https://zoya.finance/api" target="_blank" rel="noopener noreferrer">Zoya Finance API</a> - Paid API for Shariah compliance data on 40,000+ global stocks and funds, with SDK and documentation for developers. Focuses on Islamic finance. Supports English.
+* <a href="https://qelorum.com/developers" target="_blank" rel="noopener noreferrer">Qelorum API</a> - Paid fundamentals and XBRL filings API where every figure keeps its filing accession. SEC, ESEF, Tadawul, Bursa Malaysia, and IDX, with optional AAOIFI and MSCI Shariah screening on the same facts. OpenAPI spec, REST, bulk CSV, and SDKs. Supports English.
 
 ### Extensions & Others
 Browser tools and miscellaneous.
